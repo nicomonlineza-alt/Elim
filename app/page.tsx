@@ -31,7 +31,7 @@ const waysToHelp = [
 
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const nav = [{ label: "Our story", href: "#story" }, { label: "Our approach", href: "#journey" }, { label: "How we help", href: "#support" }, { label: "Get involved", href: "#involved" }, { label: "Contact", href: "#contact" }];
+  const nav = [{ label: "Our story", href: "#story" }, { label: "Our approach", href: "#journey" }, { label: "How we help", href: "#support" }, { label: "Facilities", href: "#facilities" }, { label: "Life at Elim", href: "#life" }, { label: "Get involved", href: "#involved" }, { label: "Contact", href: "#contact" }];
   return (
     <main>
       <header className="site-header">
@@ -58,7 +58,7 @@ export default function HomePage() {
             <div className="hero-values"><span><ShieldCheck size={16} /> Dignity</span><span><Heart size={16} /> Compassion</span><span><Sprout size={16} /> Independence</span></div>
           </div>
           <div className="hero-photo">
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-06-15%20at%2011.37.13-jHRj5w5rNVSbzesLWh62L5Ud7TLuiV.jpeg" alt="People connected with Elim Night Shelter" />
+            <img src="https://i.ibb.co/LXwqmfJd/outside.jpg" alt="The entrance to Elim Night Shelter in Elsies River" />
             <div className="photo-note"><span className="note-icon"><HeartHandshake size={20} /></span><span><strong>Every person matters.</strong><small>Every next step counts.</small></span></div>
           </div>
         </div>
