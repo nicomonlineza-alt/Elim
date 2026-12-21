@@ -130,3 +130,34 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 960px) { .desktop-nav { gap: 13px; font-size: 11px; } .nav-wrap { gap: 14px; } .nav-cta { padding: 12px 14px; font-size: 11px; } .hero-inner { gap: 40px; } .ways-grid { grid-template-columns: repeat(2,1fr); } .contact-section { gap: 45px; } }
 @media (max-width: 760px) { .nav-wrap { height: 72px; padding: 0 19px; } .desktop-nav, .nav-cta { display: none; } .menu-toggle { display: grid; place-items: center; padding: 8px; border: 0; color: var(--ink); background: transparent; } .mobile-nav { display: grid; padding: 8px 20px 18px; border-top: 1px solid var(--line); background: var(--paper); } .mobile-nav a { padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; font-weight: 600; } .hero-inner { grid-template-columns: 1fr; gap: 44px; padding: 65px 22px 50px; } .hero h1 { font-size: clamp(44px,12vw,62px); } .hero-lead { font-size: 14px; } .hero-photo { justify-self: center; max-width: 440px; } .hero-photo > img { height: 390px; } .photo-note { right: -7px; bottom: 18px; } .hero-bottom { padding: 20px 22px 23px; gap: 15px; } .hero-bottom div { display: block; } .hero-bottom strong { display: block; font-size: 18px; } .hero-bottom span { display: block; margin-top: 4px; font-size: 9px; line-height: 1.5; } .section-shell { padding: 72px 22px; } .intro-grid, .section-heading, .phase-section, .contact-section { grid-template-columns: 1fr; gap: 25px; } .intro-grid { margin-top: 20px; } .mission-cards { gap: 10px; margin-top: 32px; } .mission-cards article { padding: 20px; } .mission-cards h3 { font-size: 19px; } .section-heading { display: grid; } .section-heading > p { max-width: 540px; } .journey-grid { grid-template-columns: 1fr; margin-top: 30px; } .journey-card { min-height: auto; } .support-grid { grid-template-columns: repeat(2,1fr); } .support-card { min-height: 215px; padding: 19px; } .support-card h3 { font-size: 19px; } .phase-image { min-height: 300px; max-height: 390px; } .phase-copy { padding: 60px 24px 68px; } .ways-grid { gap: 10px; } .ways-grid article { padding: 19px; } .ways-grid p { min-height: 100px; } .contact-section { gap: 35px; } .contact-panel { padding: 28px; } .footer-main, .footer-bottom { flex-wrap: wrap; padding: 22px; } .footer-main > p { order: 3; width: 100%; margin: 0; } }
 @media (max-width: 430px) { .brand strong { font-size: 15px; } .brand small { font-size: 8px; } .hero-values { gap: 14px; font-size: 10px; } .hero-bottom { grid-template-columns: repeat(3,minmax(0,1fr)); } .hero-bottom strong { font-size: 16px; } .hero-bottom span { font-size: 8px; } .mission-cards, .support-grid, .ways-grid { grid-template-columns: 1fr; } .mission-cards h3 { font-size: 21px; } .support-card { min-height: 0; } .ways-grid p { min-height: 0; } .footer-bottom { gap: 10px; } }
+
+
+/* Elim photo sections */
+.facilities-section { padding-top: 86px; padding-bottom: 90px; }
+.facilities-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; margin-top: 42px; }
+.facility-card, .life-photo { min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 17px; background: var(--paper); }
+.facility-card img { width: 100%; height: 340px; object-fit: cover; }
+.facility-card figcaption { display: grid; gap: 6px; padding: 19px 22px 21px; }
+.facility-card figcaption strong { font-family: var(--font-serif),Georgia,serif; font-size: 21px; font-weight: 500; }
+.facility-card figcaption span { color: var(--muted); font-size: 12px; line-height: 1.6; }
+.life-section { background: var(--cream); }
+.life-gallery { display: grid; grid-template-columns: 1.25fr .85fr .85fr; gap: 15px; margin-top: 42px; }
+.life-photo { position: relative; min-height: 300px; }
+.life-photo img { width: 100%; height: 330px; object-fit: cover; }
+.life-photo-wide img { height: 330px; }
+.life-photo figcaption { padding: 15px 18px; color: var(--ink); font-family: var(--font-serif),Georgia,serif; font-size: 18px; }
+@media (max-width: 760px) {
+  .facilities-section { padding-top: 68px; padding-bottom: 72px; }
+  .facilities-grid { grid-template-columns: 1fr; gap: 14px; margin-top: 30px; }
+  .facility-card img { height: 300px; }
+  .life-gallery { grid-template-columns: 1fr 1fr; gap: 11px; margin-top: 30px; }
+  .life-photo-wide { grid-column: 1 / -1; }
+  .life-photo, .life-photo img, .life-photo-wide img { min-height: 0; height: 240px; }
+  .life-photo-wide img { height: 280px; }
+  .life-photo figcaption { padding: 12px 14px; font-size: 16px; }
+}
+@media (max-width: 430px) {
+  .life-gallery { grid-template-columns: 1fr; }
+  .life-photo-wide { grid-column: auto; }
+  .life-photo, .life-photo img, .life-photo-wide img { height: 250px; }
+}
