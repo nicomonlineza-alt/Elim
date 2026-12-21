@@ -89,8 +89,27 @@ export default function HomePage() {
         <div className="support-grid">{support.map(({ icon: Icon, title, text }, index) => <article className="support-card" key={title}><span className="support-icon"><Icon size={23} /></span><span className="card-number">0{index + 1}</span><h3>{title}</h3><p>{text}</p></article>)}</div>
       </section>
 
+      <section className="facilities-section section-shell" id="facilities">
+        <div className="section-heading"><div><div className="section-label">A PLACE TO FEEL SAFE</div><h2>Facilities at <em>Elim.</em></h2></div><p>Safe, practical accommodation is an important starting point. These photographs show the women's and men's accommodation areas at the shelter.</p></div>
+        <div className="facilities-grid">
+          <figure className="facility-card"><img src="https://i.ibb.co/dsjJRHZS/ladies.jpg" alt="Women's accommodation at Elim Night Shelter" loading="lazy" /><figcaption><strong>Women's accommodation</strong><span>A place to rest and regain stability.</span></figcaption></figure>
+          <figure className="facility-card"><img src="https://i.ibb.co/Q3D7JzbX/mens.jpg" alt="Men's accommodation at Elim Night Shelter" loading="lazy" /><figcaption><strong>Men's accommodation</strong><span>Safe accommodation as residents plan their next steps.</span></figcaption></figure>
+        </div>
+      </section>
+
+      <section className="life-section" id="life">
+        <div className="section-shell">
+          <div className="section-heading"><div><div className="section-label">EVERYDAY LIFE</div><h2>Life and community <em>at Elim.</em></h2></div><p>Daily life at the shelter includes shared spaces, practical activities and opportunities to connect with the wider community.</p></div>
+          <div className="life-gallery">
+            <figure className="life-photo life-photo-wide"><img src="https://i.ibb.co/Cs1zgycP/IMG-4438.jpg" alt="Community and thrift shop activities connected with Elim" loading="lazy" /><figcaption>Community activities</figcaption></figure>
+            <figure className="life-photo"><img src="https://i.ibb.co/mrKp5r1W/IMG-4439.jpg" alt="Outdoor grounds at Elim Night Shelter" loading="lazy" /><figcaption>Outdoor spaces</figcaption></figure>
+            <figure className="life-photo"><img src="https://i.ibb.co/0V29FSVD/IMG-4443.jpg" alt="Residents' dining facilities at Elim Night Shelter" loading="lazy" /><figcaption>Shared dining facilities</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
       <section className="phase-section">
-        <div className="phase-image"><img src="https://i.ibb.co/LXwqmfJd/outside.jpg" alt="Community members supporting one another" /></div>
+        <div className="phase-image"><img src="https://i.ibb.co/mrKp5r1W/IMG-4439.jpg" alt="Outdoor grounds at Elim Night Shelter" loading="lazy" /></div>
         <div className="phase-copy"><div className="section-label">THE NEXT STEP</div><h2>From rehabilitation<br />to <em>independent living.</em></h2><p>Finding a job is a major achievement. Finding a place to live — and affording deposits and moving costs — can still stand in the way of independence.</p><p>Elim's second-phase accommodation was developed to bridge that gap. It gives residents who have made progress through rehabilitation more time to secure suitable accommodation, strengthen their financial footing and practise the responsibilities of independent living.</p><ul><li><House size={17} /> Transitional accommodation while seeking a home</li><li><Wallet size={17} /> Practical budgeting and money-management skills</li><li><Sprout size={17} /> Housekeeping, self-reliance and personal responsibility</li><li><Users size={17} /> Accommodation options that recognise couples' needs</li></ul></div>
       </section>
 
