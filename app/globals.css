@@ -466,3 +466,54 @@ body { background: #f3f5f1; }
   .photo-note { padding: 11px 13px; }
   .photo-note strong { font-size: 13px; }
 }
+
+
+/* TYPOGRAPHY COLOUR PASS — neutral greys only */
+:root {
+  --ink: #30343a;
+  --muted: #73777d;
+}
+body, p, li, span, small, label, figcaption,
+.desktop-nav, .mobile-nav a, .intro-copy, .hero-lead,
+.section-heading > p, .journey-card > p:last-child,
+.support-card > p, .ways-grid p, .contact-copy > p,
+.contact-panel > p, .photo-note small, .hero-bottom span {
+  color: #73777d;
+}
+h1, h2, h3, h4, h5, h6,
+.brand strong, .photo-note strong, .mission-cards h3,
+.journey-card h3, .support-card h3, .ways-grid h3,
+.contact-panel h3, .facility-card figcaption strong,
+.life-photo figcaption {
+  color: #34383e;
+}
+.hero h1 em, .section-heading h2 em, .phase-copy h2 em,
+.involved-heading h2 em, .contact-copy h2 em {
+  color: #666b72;
+}
+.kicker, .section-label, .mission-cards p,
+.journey-card .period, .contact-details small {
+  color: #858990;
+}
+.hero-values, .hero-values svg, .hero-bottom strong,
+.journey-top, .card-number, .ways-grid article > svg,
+.ways-grid a, .contact-details > *,
+.contact-details > * > span {
+  color: #777c83;
+}
+.phase-copy, .phase-copy h2, .phase-copy h2 em,
+.phase-copy > p, .phase-copy ul, .involved-section,
+.involved-heading h2, .involved-heading h2 em,
+.involved-heading > p, .ways-grid article,
+.ways-grid h3, .ways-grid p, .ways-grid a {
+  color: #d1d3d6;
+}
+.phase-copy .section-label, .involved-heading .section-label {
+  color: #aeb2b8;
+}
+.button-gold, .nav-cta { color: #f3f4f5; }
+.button-outline { color: #5f646b; }
+.footer, .footer-main > p, .footer-bottom,
+.footer-brand small { color: #c3c6ca; }
+.footer-main > a:last-child, .footer-bottom a { color: #d0d2d5; }
+.desktop-nav a:hover, .mobile-nav a:hover { color: #42474e; }
