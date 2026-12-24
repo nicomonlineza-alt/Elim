@@ -161,3 +161,127 @@ a { color: inherit; text-decoration: none; }
   .life-photo-wide { grid-column: auto; }
   .life-photo, .life-photo img, .life-photo-wide img { height: 250px; }
 }
+
+
+/* =========================================================
+   ELIM NEO-MORPHIC VISUAL REFRESH
+   Soft, tactile surfaces with accessible contrast.
+   ========================================================= */
+:root {
+  --ink: #20382f;
+  --muted: #687970;
+  --cream: #edf1eb;
+  --paper: #edf1eb;
+  --green: #315b49;
+  --deep: #1d3b30;
+  --gold: #c59a4d;
+  --line: #dce4db;
+  --neo-light: #ffffff;
+  --neo-shadow: #cbd4ca;
+}
+body { background: var(--paper); }
+.site-header {
+  background: rgba(237,241,235,.92);
+  border-bottom: 1px solid rgba(203,212,202,.65);
+  box-shadow: 0 5px 18px rgba(42,65,52,.07);
+}
+.brand-mark {
+  border-radius: 15px;
+  background: linear-gradient(145deg,#3b6a55,#294b3d);
+  box-shadow: 5px 5px 10px #c6d0c5,-5px -5px 10px #fff;
+}
+.nav-cta, .button-gold, .button-outline {
+  border: 1px solid rgba(255,255,255,.22);
+  box-shadow: 5px 5px 11px rgba(12,35,26,.22),-3px -3px 9px rgba(255,255,255,.16);
+}
+.nav-cta { background: #315b49; }
+.nav-cta:active, .button:active { transform: translateY(1px); box-shadow: inset 3px 3px 7px rgba(0,0,0,.16),inset -3px -3px 7px rgba(255,255,255,.12); }
+.hero-photo > img {
+  border: 7px solid rgba(255,255,255,.12);
+  box-shadow: 18px 18px 34px rgba(0,0,0,.24),-8px -8px 22px rgba(255,255,255,.06);
+}
+.photo-note {
+  border: 1px solid rgba(255,255,255,.65);
+  box-shadow: 9px 9px 20px rgba(0,0,0,.2),-5px -5px 15px rgba(255,255,255,.48);
+}
+.note-icon, .mini-icon, .panel-icon {
+  background: linear-gradient(145deg,#3b6a55,#294b3d);
+  box-shadow: 4px 4px 9px rgba(25,54,41,.2),-3px -3px 8px rgba(255,255,255,.7);
+}
+.section-shell { background: transparent; }
+.intro, .support-section, .facilities-section, .contact-section { position: relative; }
+.mission-cards article,
+.journey-card,
+.support-card,
+.facility-card,
+.life-photo,
+.contact-panel {
+  border: 1px solid rgba(255,255,255,.72);
+  border-radius: 20px;
+  background: #edf1eb;
+  box-shadow: 9px 9px 20px #cbd4ca,-9px -9px 20px #ffffff;
+}
+.mission-cards article { transition: transform .22s,box-shadow .22s; }
+.mission-cards article:hover,
+.journey-card:hover,
+.support-card:hover,
+.facility-card:hover,
+.ways-grid article:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px #c5cec4,-10px -10px 22px #ffffff;
+}
+.journey-section, .life-section {
+  background: #e8ede7;
+  box-shadow: inset 8px 8px 18px #d1d9d0,inset -8px -8px 18px #fff;
+}
+.journey-card { min-height: 280px; }
+.journey-top span, .card-number { text-shadow: 1px 1px 1px rgba(255,255,255,.9); }
+.support-icon {
+  border: 1px solid rgba(255,255,255,.8);
+  background: #edf1eb;
+  box-shadow: inset 4px 4px 8px #cbd4ca,inset -4px -4px 8px #fff;
+}
+.facility-card, .life-photo { overflow: hidden; }
+.facility-card img, .life-photo img {
+  filter: saturate(.92);
+}
+.facility-card figcaption, .life-photo figcaption { background: #edf1eb; }
+.phase-section {
+  box-shadow: inset 0 10px 25px rgba(0,0,0,.12),inset 0 -10px 25px rgba(0,0,0,.12);
+}
+.phase-image img { filter: saturate(.88); }
+.involved-section {
+  background: #244737;
+  box-shadow: inset 8px 8px 18px rgba(10,30,21,.22),inset -8px -8px 18px rgba(255,255,255,.035);
+}
+.ways-grid article {
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 18px;
+  background: rgba(255,255,255,.055);
+  box-shadow: 7px 7px 16px rgba(8,28,19,.2),-4px -4px 12px rgba(255,255,255,.035);
+  transition: transform .22s,box-shadow .22s;
+}
+.contact-panel {
+  box-shadow: 10px 10px 22px #cbd4ca,-10px -10px 22px #fff;
+}
+.contact-details a, .contact-details div { min-width: 0; }
+.contact-details svg { flex-shrink: 0; }
+.footer { box-shadow: inset 0 8px 20px rgba(0,0,0,.12); }
+.menu-toggle {
+  border-radius: 12px;
+  background: #edf1eb;
+  box-shadow: 4px 4px 9px #cbd4ca,-4px -4px 9px #fff;
+}
+:focus-visible { outline: 3px solid #a97925; outline-offset: 4px; }
+@media (max-width: 760px) {
+  .mobile-nav {
+    background: #edf1eb;
+    box-shadow: inset 4px 4px 9px #cbd4ca,inset -4px -4px 9px #fff;
+  }
+  .mobile-nav a { border-bottom-color: #dce4db; }
+  .hero-photo > img { border-width: 5px; }
+  .journey-card, .support-card { border-radius: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
