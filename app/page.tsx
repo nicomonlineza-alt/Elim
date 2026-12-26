@@ -31,6 +31,12 @@ const waysToHelp = [
 
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [activeVisual, setActiveVisual] = useState(0);
+  const heroVisuals = [
+    { src: "https://i.ibb.co/LXwqmfJd/outside.jpg", alt: "The entrance to Elim Night Shelter in Elsies River", label: "A place of refuge", caption: "A safe place to begin again." },
+    { src: "https://i.ibb.co/dsjJRHZS/ladies.jpg", alt: "Women's accommodation at Elim Night Shelter", label: "Room to recover", caption: "Rest, stability and care." },
+    { src: "https://i.ibb.co/Q3D7JzbX/mens.jpg", alt: "Men's accommodation at Elim Night Shelter", label: "A pathway forward", caption: "Support for the next chapter." },
+  ];
   const nav = [{ label: "Our story", href: "#story" }, { label: "Our approach", href: "#journey" }, { label: "How we help", href: "#support" }, { label: "Facilities", href: "#facilities" }, { label: "Life at Elim", href: "#life" }, { label: "Get involved", href: "#involved" }, { label: "Contact", href: "#contact" }];
   return (
     <main>
@@ -57,9 +63,14 @@ export default function HomePage() {
             <div className="hero-actions"><a className="button button-gold" href="#journey">Discover our approach <ArrowRight size={17} /></a><a className="button button-outline" href="#involved">Stand with Elim</a></div>
             <div className="hero-values"><span><ShieldCheck size={16} /> Dignity</span><span><Heart size={16} /> Compassion</span><span><Sprout size={16} /> Independence</span></div>
           </div>
-          <div className="hero-photo">
-            <img src="https://i.ibb.co/LXwqmfJd/outside.jpg" alt="The entrance to Elim Night Shelter in Elsies River" />
-            <div className="photo-note"><span className="note-icon"><HeartHandshake size={20} /></span><span><strong>Every person matters.</strong><small>Every next step counts.</small></span></div>
+          <div className="hero-visual">
+            <div className="hero-photo" key={activeVisual}>
+              <img src={heroVisuals[activeVisual].src} alt={heroVisuals[activeVisual].alt} />
+              <div className="photo-note"><span className="note-icon"><HeartHandshake size={20} /></span><span><strong>{heroVisuals[activeVisual].label}</strong><small>{heroVisuals[activeVisual].caption}</small></span></div>
+            </div>
+            <div className="visual-controls" aria-label="Explore Elim photographs">
+              {heroVisuals.map((visual, index) => <button key={visual.label} type="button" className={activeVisual === index ? "visual-dot active" : "visual-dot"} onClick={() => setActiveVisual(index)} aria-label={`Show photograph: ${visual.label}`} aria-pressed={activeVisual === index}><span>0{index + 1}</span>{visual.label}</button>)}
+            </div>
           </div>
         </div>
         <div className="hero-bottom"><div><strong>Since 1997</strong><span>Serving people in need</span></div><div><strong>Three stages</strong><span>A considered journey of support</span></div><div><strong>One purpose</strong><span>Lasting reintegration</span></div></div>
