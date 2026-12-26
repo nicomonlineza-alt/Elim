@@ -517,3 +517,130 @@ h1, h2, h3, h4, h5, h6,
 .footer-brand small { color: #c3c6ca; }
 .footer-main > a:last-child, .footer-bottom a { color: #d0d2d5; }
 .desktop-nav a:hover, .mobile-nav a:hover { color: #42474e; }
+
+
+/* RAILWAY-INSPIRED ELIM REDESIGN — editorial, cinematic, restrained */
+:root {
+  --ink: #e7e7e9;
+  --muted: #a1a1aa;
+  --paper: #131318;
+  --cream: #191920;
+  --green: #55515f;
+  --deep: #111116;
+  --gold: #8d8995;
+  --line: #34343d;
+}
+html { scroll-behavior: smooth; }
+body { background: #131318; color: #e7e7e9; }
+.site-header { background: rgba(19,19,24,.88); border-bottom: 1px solid rgba(255,255,255,.09); box-shadow: none; }
+.brand strong, .intro h2, .section-heading h2, .phase-copy h2, .involved-heading h2, .contact-copy h2,
+.mission-cards h3, .journey-card h3, .support-card h3, .ways-grid h3, .contact-panel h3,
+.photo-note strong, .facility-card figcaption strong, .life-photo figcaption {
+  font-family: var(--font-serif), Georgia, serif; letter-spacing: -.035em; font-weight: 400;
+}
+.brand strong { color: #f1f1f2; }
+.brand small, .desktop-nav, .mobile-nav a { color: #a1a1aa; }
+.brand-mark { background: #302d38; color: #f0eff2; }
+.nav-cta { background: #51485f; color: #fff; border: 1px solid rgba(255,255,255,.12); }
+.hero { background: #131318; color: #f4f3f5; }
+.hero:before { opacity: .18; background-image: radial-gradient(rgba(255,255,255,.42) .65px,transparent .65px); background-size: 22px 22px; }
+.hero-glow { display: block; background: radial-gradient(circle,rgba(100,83,121,.22),transparent 68%); }
+.kicker, .section-label { color: #aaa5b1; }
+.kicker span { background: #817b89; }
+.hero h1 { font-family: var(--font-serif),Georgia,serif; font-size: clamp(48px,6.2vw,78px); line-height: 1.03; font-weight: 400; letter-spacing: -.045em; }
+.hero h1 em, .section-heading h2 em, .phase-copy h2 em, .involved-heading h2 em, .contact-copy h2 em { color: #bcb6c4; font-style: italic; font-weight: 400; }
+.hero-lead { color: #b8b7bf; }
+.button-gold { color: #fff; background: #554b63; }
+.button-gold:hover { background: #665a76; }
+.button-outline { color: #e5e3e8; border-color: rgba(255,255,255,.25); }
+.hero-values, .hero-values svg { color: #aaa8b0; }
+.hero-photo:before { border-color: rgba(210,204,219,.38); }
+.hero-photo > img { border: 1px solid rgba(255,255,255,.14); border-radius: 8px; box-shadow: 0 24px 70px rgba(0,0,0,.4); }
+.photo-note { background: rgba(28,27,34,.94); color: #f1f0f2; border: 1px solid rgba(255,255,255,.14); box-shadow: 0 18px 45px rgba(0,0,0,.35); }
+.photo-note strong { color: #f1f0f2; }
+.photo-note small { color: #aaa8b0; }
+.note-icon { background: #51485f; }
+.hero-bottom { border-top-color: rgba(255,255,255,.13); }
+.hero-bottom strong { color: #e4e1e8; font-family: var(--font-serif),Georgia,serif; font-weight: 400; }
+.hero-bottom span { color: #a1a1aa; }
+.section-shell { color: #e7e7e9; }
+.intro h2, .section-heading h2, .phase-copy h2, .involved-heading h2, .contact-copy h2 { color: #f0eff2; }
+.intro-copy, .intro-copy .lead, .section-heading > p, .contact-copy > p { color: #aaa9b1; }
+.mission-cards article, .journey-card, .support-card, .facility-card, .life-photo, .contact-panel {
+  color: #e7e7e9; background: #191920; border: 1px solid #33323b; border-radius: 9px;
+  box-shadow: 0 14px 34px rgba(0,0,0,.18);
+}
+.mission-cards h3, .journey-card h3, .support-card h3, .facility-card figcaption strong, .life-photo figcaption, .contact-panel h3 { color: #e9e8eb; }
+.mission-cards p, .journey-card .period, .section-label, .kicker { color: #aaa5b1; }
+.mini-icon, .panel-icon { background: #393440; color: #e9e6ed; }
+.journey-section, .life-section { background: #17171d; box-shadow: none; }
+.journey-top, .card-number, .support-icon { color: #bcb6c4; }
+.journey-card > p:last-child, .support-card > p, .facility-card figcaption span { color: #a4a3ac; }
+.support-icon { background: #24232b; border: 1px solid #3a3842; box-shadow: none; }
+.facility-card figcaption, .life-photo figcaption { background: #191920; }
+.facility-card img, .life-photo img { filter: saturate(.78) brightness(.88); }
+.phase-section { background: #191820; }
+.phase-copy, .phase-copy h2, .phase-copy > p, .phase-copy ul { color: #e5e3e8; }
+.phase-copy > p { color: #b2b0b9; }
+.involved-section { background: #17171d; color: #e7e7e9; }
+.involved-heading h2, .involved-heading h2 em { color: #efedf1; }
+.involved-heading > p { color: #aaa9b1; }
+.ways-grid article { background: #1c1b22; border: 1px solid #37353f; color: #e7e7e9; box-shadow: none; }
+.ways-grid article > svg, .ways-grid a { color: #c0bac8; }
+.ways-grid h3, .ways-grid p { color: #e1dfe4; }
+.ways-grid p { opacity: .72; }
+.contact-details > *, .contact-details > * > span { color: #d5d3da; }
+.contact-details small { color: #9996a1; }
+.contact-panel > p { color: #aaa9b1; }
+.footer { background: #101015; border-top: 1px solid #2d2c34; }
+.footer-main > p, .footer-bottom, .footer-brand small { color: #a1a1aa; }
+.footer-brand .brand-mark { background: #393440; color: #eee; }
+.footer-main > a:last-child, .footer-bottom a { color: #d0ccd6; }
+.mobile-nav { background: #191920; border-color: #34333c; }
+.mobile-nav a { border-color: #34333c; }
+.menu-toggle { color: #eee; background: #25242c; box-shadow: none; }
+.hero-visual { width: 100%; max-width: 510px; justify-self: end; }
+.hero-visual .hero-photo { max-width: none; }
+.hero-photo { animation: heroPhotoIn .55s ease both; }
+.visual-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 19px; }
+.visual-dot { display: inline-flex; align-items: center; gap: 9px; padding: 9px 12px; color: #aaa8b1; background: transparent; border: 1px solid #393741; border-radius: 5px; font: inherit; font-size: 10px; cursor: pointer; transition: background .2s,border-color .2s,color .2s; }
+.visual-dot span { color: #77737e; font-family: ui-monospace,monospace; }
+.visual-dot:hover, .visual-dot.active { color: #f1eff4; background: #282530; border-color: #777080; }
+.visual-dot.active span { color: #d4cdda; }
+@keyframes heroPhotoIn { from { opacity: .45; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.mission-cards article, .journey-card, .support-card, .facility-card, .ways-grid article { transition: transform .22s ease,border-color .22s ease,background .22s ease; }
+.mission-cards article:hover, .journey-card:hover, .support-card:hover, .facility-card:hover, .ways-grid article:hover { transform: translateY(-3px); border-color: #625b6b; box-shadow: 0 18px 42px rgba(0,0,0,.28); }
+.nav-cta, .button { transition: transform .2s ease,background .2s ease,border-color .2s ease; }
+@media (max-width: 760px) {
+  .hero-visual { justify-self: center; }
+  .hero-photo > img { height: 340px; }
+  .visual-controls { gap: 6px; }
+  .visual-dot { flex: 1 1 auto; justify-content: center; padding: 9px 8px; font-size: 9px; }
+  .mission-cards article, .journey-card, .support-card, .facility-card, .life-photo, .contact-panel { box-shadow: 0 10px 25px rgba(0,0,0,.18); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo { animation: none; }
+  *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+
+/* SUBTLE HEADING TINT — muted sage-grey, restrained against charcoal */
+h1, h2, h3, h4, h5, h6,
+.brand strong,
+.photo-note strong,
+.mission-cards h3,
+.journey-card h3,
+.support-card h3,
+.ways-grid h3,
+.contact-panel h3,
+.facility-card figcaption strong,
+.life-photo figcaption {
+  color: #d9e0da;
+}
+.hero h1 em,
+.section-heading h2 em,
+.phase-copy h2 em,
+.involved-heading h2 em,
+.contact-copy h2 em {
+  color: #aebcaf;
+}
