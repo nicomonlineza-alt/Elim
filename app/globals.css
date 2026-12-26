@@ -622,3 +622,25 @@ body { background: #131318; color: #e7e7e9; }
   .hero-photo { animation: none; }
   *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+
+/* SUBTLE HEADING TINT — muted sage-grey, restrained against charcoal */
+h1, h2, h3, h4, h5, h6,
+.brand strong,
+.photo-note strong,
+.mission-cards h3,
+.journey-card h3,
+.support-card h3,
+.ways-grid h3,
+.contact-panel h3,
+.facility-card figcaption strong,
+.life-photo figcaption {
+  color: #d9e0da;
+}
+.hero h1 em,
+.section-heading h2 em,
+.phase-copy h2 em,
+.involved-heading h2 em,
+.contact-copy h2 em {
+  color: #aebcaf;
+}
