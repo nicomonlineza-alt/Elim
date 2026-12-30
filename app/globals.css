@@ -682,3 +682,7 @@ p,
 .facility-card figcaption span {
   color: #ffffff;
 }
+
+
+/* Softer emphasis for the Christian-based centre paragraph */
+.faith-description { color: #c0bfc7; }
