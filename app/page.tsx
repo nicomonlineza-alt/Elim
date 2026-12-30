@@ -80,7 +80,7 @@ export default function HomePage() {
         <div className="section-label">OUR STORY</div>
         <div className="intro-grid">
           <h2>A place of refuge<br />in the wilderness.</h2>
-          <div className="intro-copy"><p className="lead">Elim takes its name from the biblical oasis — a place of rest and refreshment in the wilderness. Since opening on 2 September 1997, that idea has shaped our work.</p><p>We are a Christian-based centre serving homeless and destitute adults. Our purpose is not simply to provide temporary accommodation, but to care for the whole person and help each resident move towards a more stable, self-supporting future.</p><p>We work alongside churches, clinics, rehabilitation centres, neighbouring businesses, other shelters and community organisations because lasting change is built together.</p></div>
+          <div className="intro-copy"><p className="lead">Elim takes its name from the biblical oasis — a place of rest and refreshment in the wilderness. Since opening on 2 September 1997, that idea has shaped our work.</p><p className="faith-description">We are a Christian-based centre serving homeless and destitute adults. Our purpose is not simply to provide temporary accommodation, but to care for the whole person and help each resident move towards a more stable, self-supporting future.</p><p>We work alongside churches, clinics, rehabilitation centres, neighbouring businesses, other shelters and community organisations because lasting change is built together.</p></div>
         </div>
         <div className="mission-cards">
           <article><span className="mini-icon"><Sprout /></span><p>OUR VISION</p><h3>A positive and lasting impact on every life that comes through our gates.</h3></article>
