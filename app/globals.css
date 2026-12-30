@@ -644,3 +644,23 @@ h1, h2, h3, h4, h5, h6,
 .contact-copy h2 em {
   color: #aebcaf;
 }
+
+
+/* PARAGRAPH READABILITY PASS — lift body copy without changing the dark palette */
+.hero-lead,
+.intro-copy,
+.intro-copy .lead,
+.section-heading > p,
+.journey-card > p:last-child,
+.support-card > p,
+.phase-copy > p,
+.involved-heading > p,
+.ways-grid p,
+.contact-copy > p,
+.contact-panel > p,
+.photo-note small,
+.facility-card figcaption span {
+  color: #c0bfc7;
+}
+.ways-grid p { opacity: 1; color: #c0bfc7; }
+.hero-bottom span { color: #b9b8c1; }
