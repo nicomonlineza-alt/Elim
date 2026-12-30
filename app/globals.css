@@ -664,3 +664,21 @@ h1, h2, h3, h4, h5, h6,
 }
 .ways-grid p { opacity: 1; color: #c0bfc7; }
 .hero-bottom span { color: #b9b8c1; }
+
+
+/* PARAGRAPH TEXT — pure white for clear readability */
+p,
+.hero-lead,
+.intro-copy,
+.intro-copy .lead,
+.section-heading > p,
+.journey-card > p:last-child,
+.support-card > p,
+.phase-copy > p,
+.involved-heading > p,
+.ways-grid p,
+.contact-copy > p,
+.contact-panel > p,
+.facility-card figcaption span {
+  color: #ffffff;
+}
