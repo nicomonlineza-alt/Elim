@@ -686,3 +686,22 @@ p,
 
 /* Softer emphasis for the Christian-based centre paragraph */
 .faith-description { color: #c0bfc7; }
+
+
+/* WARMER GREEN ACCENTS — section subheadings and highlighted heading text */
+.kicker,
+.section-label,
+.mission-cards article > p,
+.journey-card .period {
+  color: #b2b88a;
+}
+.kicker span {
+  background: #b2b88a;
+}
+.hero h1 em,
+.section-heading h2 em,
+.phase-copy h2 em,
+.involved-heading h2 em,
+.contact-copy h2 em {
+  color: #b2b88a;
+}
